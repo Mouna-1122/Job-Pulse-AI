@@ -12,7 +12,7 @@ A full-stack, serverless AI-powered job portal with a premium cyber-futuristic U
 
 ## 🔗 Live Demo
 
-🌐 **GitHub:** [github.com/Hemanth0773/jobpulse-ai](https://github.com/Hemanth0773/jobpulse-ai)
+🌐 **GitHub:** [github.com/Mouna-1122/jobpulse-ai](https://github.com/Mouna-1122/jobpulse-ai)
 
 ---
 
